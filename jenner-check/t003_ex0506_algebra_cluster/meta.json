@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_ex0506_algebra_cluster",
+  "source_file": "Sampling_Design_and_Analysis_Data_Sets_and_Code/Code/example0506.sas",
+  "source_blob_sha": "5147b134da18fdfd131071852edccfa14f58e347",
+  "source_commit": "0a75b9a2b2771595b0e536906418e6edd273c1ef",
+  "notes": "Lohr Example 5.6: PROC SURVEYMEANS with CLUSTER, then PROC GLM; first 90 rows of algebra.csv inlined as datalines."
+}

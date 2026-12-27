@@ -1,0 +1,57 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Analyzes the data in Example 5.6 of Sampling: Design and Analysis, 2nd ed.
+5             by S. Lohr. Copyright 2008 by Sharon Lohr */
+6
+7          options ls=78 nocenter nodate;
+NOTE: Option LS changed to 78.
+8          data algebra;
+9             infile datalines delimiter= ',';
+10            input class Mi score;
+11            sampwt = 187/12;
+12         datalines;
+103        ;
+104        run;
+
+NOTE: The data set WORK.ALGEBRA has 90 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+105
+106        proc surveymeans data=algebra total = 187 nobs mean sum clm clsum df;
+107           cluster class;
+108           var score;
+109           weight sampwt;
+110           ods output Statistics=myout;
+111        run;
+NOTE: The data set WORK.MYOUT has 1 observations and 11 variables.
+NOTE: PROCEDURE SURVEYMEANS used (Total process time):
+      real time           0.06 seconds
+      cpu time            0.05 seconds
+      
+
+112
+113        proc print data=myout;
+114        run;
+
+NOTE: There were 1 observations read from the data set WORK.MYOUT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115
+116        proc glm data = algebra;
+117           class class;
+118           model score = class;
+119           means class;
+120        run;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

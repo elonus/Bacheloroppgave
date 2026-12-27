@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_ex0204_numseven",
+  "source_file": "Sampling_Design_and_Analysis_Data_Sets_and_Code/Code/example0204.sas",
+  "source_blob_sha": "d89e7b6a9d09d38eb443892fbf1b120deabda32c",
+  "source_commit": "0a75b9a2b2771595b0e536906418e6edd273c1ef",
+  "notes": "Lohr Example 2.4: PROC FREQ of the number of 7s over the 70 possible samples; samples.csv inlined as datalines (all 70 rows)."
+}

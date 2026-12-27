@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-27T07:41:47.451741Z",
+  "_captured_run_id": "r_98401b0bf902486793a8c129e6b4a306",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.COOTS has 90 observations and 7 variables.",
+    "NOTE: There were 90 observations read from the data set WORK.MEANOUT.",
+    "NOTE: The data set WORK.MEANOUT has 90 observations and 8 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
