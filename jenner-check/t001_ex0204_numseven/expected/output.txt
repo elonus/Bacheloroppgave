@@ -1,0 +1,11 @@
+                                                   The Jenner System               07:41 Sunday, December 27, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                             numseven    Frequency     Percent     Frequency      Percent
+                             -------------------------------------------------------------
+                                    0           5        7.14             5         7.14
+                                    1          30       42.86            35        50.00
+                                    2          30       42.86            65        92.86
+                                    3           5        7.14            70       100.00

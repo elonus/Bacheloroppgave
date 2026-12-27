@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-27T07:41:47.450856Z",
+  "_captured_run_id": "r_ea8970c64bc84909bbca56c2cda3d859",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ALGEBRA has 90 observations and 4 variables.",
+    "NOTE: The data set WORK.MYOUT has 1 observations and 11 variables.",
+    "NOTE: There were 1 observations read from the data set WORK.MYOUT."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

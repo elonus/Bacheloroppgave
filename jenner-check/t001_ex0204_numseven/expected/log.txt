@@ -1,0 +1,37 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Calculates the sampling distribution in Example 2.4 of Sampling: Design and Analysis,
+5             2nd ed., by Sharon L. Lohr.  Copyright 2009, Sharon L. Lohr */
+6
+7          data samples;
+8             infile datalines delimiter=",";
+9             input sampnum u1 u2 u3 u4 y1 y2 y3 y4 total;
+10            /* define variables that can be used to count the number of 7s */
+11            if y1 = 7 then numseven = 1; else numseven = 0;
+12            if y2 = 7 then numseven = numseven + 1;
+13            if y3 = 7 then numseven = numseven + 1;
+14            if y4 = 7 then numseven = numseven + 1;
+15         datalines;
+86         ;
+87         run;
+
+NOTE: The data set WORK.SAMPLES has 70 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+88
+89         /* Find the frequency distribution of the 70 samples from the population in Example 2.2 */
+90
+91         proc freq data=samples;
+92            tables numseven;
+93         run;
+NOTE: There were 70 observations read from the data set WORK.SAMPLES.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

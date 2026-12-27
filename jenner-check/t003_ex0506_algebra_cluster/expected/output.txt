@@ -1,0 +1,88 @@
+The Jenner System                                                            1
+
+
+The SURVEYMEANS Procedure
+
+     Data Summary
+
+     Number of Clusters                  4
+     Number of Observations              90
+     Sum of Weights                      1402.5
+
+Statistics
+                                                                               95% CL for Mean                                                    95% CL for Sum
+Variable                N        DF            Mean  Std Error of Mean                                             Sum  Std Error of Sum
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+score                  90         3       61.044444           1.376264      56.6645579      65.4243310           85615       6713.891927      64248.2328     106981.4339
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+The Jenner System                                                            2
+
+        Var
+Obs    Name                N    DF            Mean          StdErr
+
+ 1     score              90     3       61.044444        1.376264
+
+            Lower         Upper                              Lower
+Obs        CLMean        CLMean         Sum     StdDev       CLSum
+
+ 1     56.6645579    65.4243310    85614.83    6713.89    64248.23
+
+           Upper
+Obs        CLSum
+
+ 1     106981.43
+
+
+The Jenner System                                                            3
+
+The GLM Procedure
+    Class Level Information    
+
+Class       Levels  Values     
+--------  --------  -----------
+class            4  23 37 38 39
+
+Number of Observations Read        90
+Number of Observations Used        90
+
+
+The Jenner System                                                            4
+
+The GLM Procedure
+                       Dependent Variable: score                       
+
+                                Sum of                                 
+Source                 DF      Squares  Mean Square   F Value    Pr > F
+---------------  --------  -----------  -----------  --------  --------
+Model                   3    475.57350    158.52450      0.43    0.7302
+Error                  86  31512.24872    366.42150                    
+Corrected Total        89  31987.82222                                 
+
+R-Square  Coeff Var  Root MSE  score Mean
+--------  ---------  --------  ----------
+0.014867   31.35771  19.14214    61.04444
+
+Source          DF    Type I SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+class            3  475.5735043  158.5245014      0.43    0.7302
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+class            3  475.5735043  158.5245014      0.43    0.7302
+
+
+The Jenner System                                                            5
+
+The GLM Procedure
+
+Level of                          ------------score------------
+class                       N             Mean          Std Dev
+------------     ------------     ------------     ------------
+23                         20       61.5000000       17.5963513
+37                         26       64.2307692       21.4649625
+38                         24       58.4166667       20.4831143
+39                         20       59.6000000       15.3224981
+

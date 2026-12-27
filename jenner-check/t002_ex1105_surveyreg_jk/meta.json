@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ex1105_surveyreg_jk",
+  "source_file": "Sampling_Design_and_Analysis_Data_Sets_and_Code/Code/example1105.sas",
+  "source_blob_sha": "4186acc42b81c3ef2256d1153a21beec04c198f5",
+  "source_commit": "0a75b9a2b2771595b0e536906418e6edd273c1ef",
+  "notes": "Lohr Example 11.5: PROC SURVEYREG with linearization and jackknife variance on anthsrs/anthuneq; first 60 rows of each CSV inlined as datalines."
+}
